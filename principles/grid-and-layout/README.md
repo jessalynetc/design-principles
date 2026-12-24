@@ -12,6 +12,7 @@ Starting values by field: [`fields.md`](fields.md)
 | Column | Vertical strip that holds content | Elements start and end on column edges |
 | Gutter | Space between columns | Must stay empty, unless an element spans across it |
 | Row | Horizontal division | Added when content repeats or aligns in both directions |
+| Hang line | Horizontal line that content hangs from | Repeated items start at the same height on every page or screen |
 | Module | Where a column and a row cross | Images and cards fill whole modules |
 | Baseline | Evenly spaced horizontal lines, one line of body text apart | Text in neighboring columns sits on the same lines |
 

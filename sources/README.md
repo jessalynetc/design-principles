@@ -6,8 +6,8 @@ One note per resource. A note records what the source teaches in our own words a
 | --- | --- | --- | --- |
 | [Using Grids in Interface Designs](nngroup-using-grids.md) | Article | Grid and layout | Full |
 | [The FULL 2026 Guide To Layout & Composition](satori-layout-composition-2026.md) | Video | Grid and layout | Partial |
-| [YouTube video gUzkRue28VI](youtube-guzkrue28vi.md) | Video | Grid and layout | Not yet |
-| [YouTube video M8afKKlwJAk](youtube-m8afkklwjak.md) | Video | Grid and layout | Not yet |
+| [Learn EVERY Graphic Design Grid In 8 Minutes!](satori-every-grid.md) | Video | Grid and layout | Partial |
+| [Grid Systems in Graphic Design](adobe-grid-systems.md) | Video | Grid and layout | Partial |
 | [Typescale](typescale.md) | Tool | Type scale | Full |
 
 **Read** has three values:
