@@ -9,6 +9,10 @@ Design basics written so that AI agents can apply them, and people can read them
 | [Grid and layout](principles/grid-and-layout/README.md) | Where things go, how they align, and how much space sits between them |
 | [Type scale](principles/type-scale/README.md) | Which text sizes exist, and which role each one plays |
 
+## Personal taste
+
+The principles hold for anyone. The owner's own preferences are kept separately in [`taste/`](taste/README.md), and only what they have confirmed is used.
+
 ## How the repo is organized
 
 | Path | Holds |
@@ -16,8 +20,12 @@ Design basics written so that AI agents can apply them, and people can read them
 | [`AGENTS.md`](AGENTS.md) | The entry point for agents: working order, priorities and final review |
 | `principles/<name>/README.md` | The principle itself: rules, decisions, common failures and a checklist |
 | `principles/<name>/fields.md` | Starting values for interface, graphic and brand work |
+| [`taste/`](taste/README.md) | The owner's style, personal rubric and reference notes |
+| [`.claude/agents/design-critic.md`](.claude/agents/design-critic.md) | A critic that reviews screenshots without seeing how they were made |
+| [`.claude/skills/project-starter/`](.claude/skills/project-starter/SKILL.md) | Sets up a notebook for each project |
+| [`tests/`](tests/README.md) | A blind test of whether the repo helps, and its results |
 | [`sources/`](sources/README.md) | One note per article, video or tool, recording what it teaches and whether it has been read in full |
-| [`templates/`](templates) | Blank files for a new principle or source |
+| [`templates/`](templates) | Blank files for a new principle, source or project notebook |
 
 Rules live in `principles/`, and evidence lives in `sources/`. A new resource can therefore sharpen an existing rule without creating a new folder.
 

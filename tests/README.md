@@ -1,0 +1,34 @@
+# Blind test
+
+Checks whether this repo leads to work the owner prefers. It is a check on their preference, not proof of quality. The idea comes from [Michael Barsky](../sources/barsky-teaching-ai-to-design.md); the split into three versions is ours, so that the principles and the taste can be judged separately.
+
+## Versions
+
+| Version | The agent is given |
+| --- | --- |
+| None | The prompt only |
+| Principles | The prompt, `AGENTS.md` and `principles/`, without `taste/` |
+| Principles and taste | The prompt and the whole repo |
+
+Do not run the third version until `taste/STYLE.md` has Confirmed entries. Until then, compare the first two.
+
+## Running a round
+
+1. Write one prompt. Do not mention style, and do not change it between versions.
+2. Give each version to a new session, using the same model and settings. Run "None" in an empty folder outside this repo, and check that no global instructions load the taste files.
+3. Take the first result from each. Do not rerun a weak one.
+4. Render all of them at the same sizes, and give them letters in random order. Whoever shows them must not reveal or hint at the key.
+5. The owner picks a favorite and says why, before the key is revealed.
+6. Log the round, including the losses.
+
+## Reading the results
+
+- Keep separate counts for expressive work (posters, campaigns, covers) and everyday work (forms, settings, calendars). Barsky's own results differed a lot between the two.
+- Write down the commit used. Rounds from before and after a rule change do not measure the same thing.
+- With three versions, picking at random would choose each about a third of the time; with two, half. A handful of rounds shows little.
+- When "None" wins, ask why. A rule may be too strict, or the taste may be repeating earlier work.
+
+## Log
+
+| Date | Commit | Prompt | Kind | Versions | Picked | Why |
+| --- | --- | --- | --- | --- | --- | --- |

@@ -1,0 +1,5 @@
+# Reference images are other people's work. They stay on your computer; only the notes are shared.
+taste/references/*
+!taste/references/README.md
+!taste/references/TASTE-ANALYSIS.md
+.DS_Store

@@ -9,6 +9,7 @@ One note per resource. A note records what the source teaches in our own words a
 | [Learn EVERY Graphic Design Grid In 8 Minutes!](satori-every-grid.md) | Video | Grid and layout | Partial |
 | [Grid Systems in Graphic Design](adobe-grid-systems.md) | Video | Grid and layout | Partial |
 | [Typescale](typescale.md) | Tool | Type scale | Full |
+| [How I'm teaching AI to design like me](barsky-teaching-ai-to-design.md) | Article | Taste, review and testing | Full |
 
 **Read** has three values:
 
