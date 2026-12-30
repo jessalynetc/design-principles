@@ -1,6 +1,6 @@
-# Personal style
+# Personal style (blank template)
 
-What this repo's owner likes, in their own words. The [principles](../principles) say what works for anyone; this file says what they would choose among the things that work. How it is kept up to date: [`README.md`](README.md)
+What the owner of a piece likes, in their own words. This public copy stays blank: keep a filled-in version in a private repo or on your computer. The [principles](../principles) say what works for anyone; this file says what they would choose among the things that work. How it is kept up to date: [`README.md`](README.md)
 
 **How to apply it**
 
@@ -10,7 +10,7 @@ What this repo's owner likes, in their own words. The [principles](../principles
 
 ## Confirmed
 
-Nothing yet. The interview is in progress.
+Nothing yet.
 
 ## To confirm
 

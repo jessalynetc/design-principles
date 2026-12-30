@@ -11,7 +11,7 @@ Design basics written so that AI agents can apply them, and people can read them
 
 ## Personal taste
 
-The principles hold for anyone. The owner's own preferences are kept separately in [`taste/`](taste/README.md), and only what they have confirmed is used.
+The principles hold for anyone. Personal preferences are kept separately: [`taste/`](taste/README.md) has blank templates to fill in and keep private.
 
 ## How the repo is organized
 
@@ -20,7 +20,7 @@ The principles hold for anyone. The owner's own preferences are kept separately 
 | [`AGENTS.md`](AGENTS.md) | The entry point for agents: working order, priorities and final review |
 | `principles/<name>/README.md` | The principle itself: rules, decisions, common failures and a checklist |
 | `principles/<name>/fields.md` | Starting values for interface, graphic and brand work |
-| [`taste/`](taste/README.md) | The owner's style, personal rubric and reference notes |
+| [`taste/`](taste/README.md) | Blank templates for a personal style, rubric and reference notes |
 | [`.claude/agents/design-critic.md`](.claude/agents/design-critic.md) | A critic that reviews screenshots without seeing how they were made |
 | [`.claude/skills/project-starter/`](.claude/skills/project-starter/SKILL.md) | Sets up a notebook for each project |
 | [`tests/`](tests/README.md) | A blind test of whether the repo helps, and its results |

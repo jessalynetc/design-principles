@@ -1,4 +1,4 @@
-# Personal rubric
+# Personal rubric (blank template)
 
 Checks that come from the owner's taste. They are used together with the checklist at the end of each [principle](../principles), which covers what any piece needs.
 

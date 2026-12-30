@@ -8,9 +8,9 @@ Checks whether this repo leads to work the owner prefers. It is a check on their
 | --- | --- |
 | None | The prompt only |
 | Principles | The prompt, `AGENTS.md` and `principles/`, without `taste/` |
-| Principles and taste | The prompt and the whole repo |
+| Principles and taste | The prompt, the whole repo and the owner's private style file |
 
-Do not run the third version until `taste/STYLE.md` has Confirmed entries. Until then, compare the first two.
+Do not run the third version until the style file has Confirmed entries. Until then, compare the first two.
 
 ## Running a round
 

@@ -1,6 +1,6 @@
 # Taste
 
-Personal preferences, kept apart from the universal [principles](../principles) so that neither blurs the other. The method is adapted from [Michael Barsky](../sources/barsky-teaching-ai-to-design.md).
+Personal preferences, kept apart from the universal [principles](../principles) so that neither blurs the other. These files are **blank templates**. Because this repo is public, keep the filled-in copies somewhere private and give the agent their path. The method is adapted from [Michael Barsky](../sources/barsky-teaching-ai-to-design.md).
 
 | File | Holds |
 | --- | --- |
