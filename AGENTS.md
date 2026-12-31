@@ -8,6 +8,7 @@ Use these principles whenever you make or review something visual: an interface,
 | --- | --- |
 | Position, alignment, columns, margins, spacing, breakpoints | [`principles/grid-and-layout/README.md`](principles/grid-and-layout/README.md) |
 | Text sizes, heading levels, line height, line length | [`principles/type-scale/README.md`](principles/type-scale/README.md) |
+| How to set up an owner's taste, notebook and critic | [`guides/teach-ai-your-taste.md`](guides/teach-ai-your-taste.md) |
 | Anything the principles leave open: mood, density, character | The owner's style file, if you were given one. [`taste/`](taste/README.md) holds blank templates |
 
 Nearly every piece needs the first two. Then open `fields.md` beside each one for starting values in your field. You do not need `sources/` to design; it is there for checking where a rule came from.

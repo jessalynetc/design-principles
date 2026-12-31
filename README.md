@@ -23,6 +23,7 @@ The principles hold for anyone. Personal preferences are kept separately: [`tast
 | [`taste/`](taste/README.md) | Blank templates for a personal style, rubric and reference notes |
 | [`.claude/agents/design-critic.md`](.claude/agents/design-critic.md) | A critic that reviews screenshots without seeing how they were made |
 | [`.claude/skills/project-starter/`](.claude/skills/project-starter/SKILL.md) | Sets up a notebook for each project |
+| [`guides/teach-ai-your-taste.md`](guides/teach-ai-your-taste.md) | Step-by-step setup for teaching an AI someone's taste |
 | [`tests/`](tests/README.md) | A blind test of whether the repo helps, and its results |
 | [`sources/`](sources/README.md) | One note per article, video or tool, recording what it teaches and whether it has been read in full |
 | [`templates/`](templates) | Blank files for a new principle, source or project notebook |
