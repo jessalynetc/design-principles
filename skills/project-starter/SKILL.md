@@ -5,7 +5,7 @@ description: Sets up a notebook of three files for a design project, so that a n
 
 # Project starter
 
-Create three files in the project's own folder, from the templates in `templates/project/` of the design-principles repo:
+Create three files in the project's own folder, from the [templates](../../templates/project/) in the design-principles repo:
 
 | File | Holds |
 | --- | --- |

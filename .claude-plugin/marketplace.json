@@ -1,0 +1,12 @@
+{
+  "name": "jessalyn-design",
+  "description": "Design skills kept and improved in the design-principles repo.",
+  "owner": { "name": "jessalynetc" },
+  "plugins": [
+    {
+      "name": "design-principles",
+      "source": "./",
+      "description": "Design foundations, an independent design review and a project starter."
+    }
+  ]
+}

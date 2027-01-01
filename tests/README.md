@@ -21,6 +21,10 @@ Do not run the third version until the style file has Confirmed entries. Until t
 5. The owner picks a favorite and says why, before the key is revealed.
 6. Log the round, including the losses.
 
+## Rounds for generated images
+
+Use one image generator for every version, with the same model, size and settings. Only the prompt changes: the plain request for "None", and the request plus the confirmed style for the others. Give reference pictures to none of the versions, or to all of them, because a picture steers the result more than words do. Count these rounds separately from page designs: they test the written style and the generator together.
+
 ## Reading the results
 
 - Keep separate counts for expressive work (posters, campaigns, covers) and everyday work (forms, settings, calendars). Barsky's own results differed a lot between the two.

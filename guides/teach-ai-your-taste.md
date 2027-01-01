@@ -34,11 +34,12 @@ Do them in order. Do not start a step until the one before it passes its "Done w
 
 - **Do:** make the global instructions load the style file and the rubric. If a global file exists, show it before changing it.
 - **Write:** `~/.claude/CLAUDE.md`, or the equivalent for the tool.
+- **Ours, for someone who works only in the cloud:** nothing is written to a computer. Keep the style file in a private repo, load it from that repo's `CLAUDE.md`, and attach the repo to every project. Install the skills as a plugin, as the [README](../README.md) describes.
 - **Done when:** a new chat, asked "Without opening any files, what do you know about my design taste?", answers correctly.
 
 ### 4. Make the project starter
 
-- **Do:** install the [`project-starter`](../.claude/skills/project-starter/SKILL.md) skill.
+- **Do:** install the [`project-starter`](../skills/project-starter/SKILL.md) skill.
 - **Done when:** a new chat can say what the skill does.
 
 ### 5. Run it on a real project
@@ -49,7 +50,7 @@ Do them in order. Do not start a step until the one before it passes its "Done w
 
 ### 6. Add the critic (optional)
 
-- **Do:** ask what the owner looks at first, put it in the rubric, and install the [`design-critic`](../.claude/agents/design-critic.md) agent.
+- **Do:** ask what the owner looks at first, put it in the rubric, and install the [`design-critic`](../agents/design-critic.md) agent.
 - **Rules:** screenshots only, no reasoning from the maker, two rounds at most.
 - **Done when:** it names specific problems on a real screen. If it only praises, make it stricter.
 

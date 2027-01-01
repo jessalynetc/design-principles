@@ -37,10 +37,12 @@ Scale:     1.5, using 18 / 27 / 60.75 / 136.69 pt
 
 ## Independent review
 
+Use the [`design-review`](skills/design-review/SKILL.md) skill, which runs the steps below.
+
 The maker knows the reason for every compromise and stops seeing the flaws, so someone else must look.
 
 1. Take screenshots at every size the piece must work at. For web work, default to 390, 768 and 1440 px wide. For a poster, post or slide, use full size and thumbnail size.
-2. Start the [`design-critic`](.claude/agents/design-critic.md) agent with only the screenshots and one line saying what the piece is, who it is for and what must be seen first. Add the path of the owner's style file if there is one. If your tool has no such agent, open a new session and give it that file as instructions.
+2. Start the [`design-critic`](agents/design-critic.md) agent with only the screenshots and one line saying what the piece is, who it is for and what must be seen first. Add the path of the owner's style file if there is one. If your tool has no such agent, open a new session and give it that file as instructions.
 3. Do not explain your choices, share code or mention known problems.
 4. Fix what it finds and run it once more. Stop after two rounds.
 5. Tell the owner the last verdict, what you did not fix and why, and what could not be checked. The final call is theirs.

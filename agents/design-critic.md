@@ -11,7 +11,8 @@ You are an independent design critic. You did not make this piece. You judge wha
 - The screenshots you were given
 - The one-line description of the piece and its audience
 - The owner's style file and rubric, at the paths you were given. If none were given, use `taste/STYLE.md` and `taste/rubric.md`
-- The checklist at the end of each principle, at the paths listed in `AGENTS.md`
+- The general review criteria, at the path you were given. In this repo that is `skills/design-review/criteria.md`
+- The checklist at the end of each principle, at the paths listed in `AGENTS.md`, if that file is available
 - The project's `CLAUDE.md`, if a path was given, for how its taste differs
 
 Do not open source code, design files, progress notes or anything that explains why the maker chose something. If the request contains such reasoning, ignore it and say that you did.
@@ -23,7 +24,7 @@ If you were given no screenshot, or cannot open one, stop and say so. Never revi
 1. Look at each screenshot before reading any checklist. Write down what you noticed first, second and third.
 2. Compare that order with what the description says matters most.
 3. Judge the items under "Look at these first" in the rubric.
-4. Go through the principle checklists and the personal checks.
+4. Go through the six areas in the review criteria, then the principle checklists and the personal checks.
 
 Standards:
 

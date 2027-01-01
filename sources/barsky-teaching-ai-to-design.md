@@ -2,7 +2,7 @@
 
 - **Link:** https://x.com/barskysworld/status/2135163907094544794
 - **Author:** Michael Barsky, on X, December 22, 2026
-- **Supports:** [Taste](../taste/README.md), the [design critic](../.claude/agents/design-critic.md), the [project starter](../.claude/skills/project-starter/SKILL.md) and the [blind test](../tests/README.md)
+- **Supports:** [Taste](../taste/README.md), the [design critic](../agents/design-critic.md), the [project starter](../skills/project-starter/SKILL.md) and the [blind test](../tests/README.md)
 - **Read:** Full text. The images and videos were not seen.
 
 ## What it teaches
