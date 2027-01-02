@@ -36,6 +36,8 @@ If two rows seem to fit, ask whether one item should always win. If so, use a hi
 The grid carries a hierarchy; it cannot invent one. Give the first-ranked item a clear lead through scale, contrast, isolation or position ([Satori Graphics](../../sources/satori-layout-composition-2026.md)). Two items with equal emphasis compete, and neither is seen first.
 
 - Build the lead from size, weight, solid areas and position. Items of different importance must not get equal columns and equal marks.
+- **Items in one series are peers.** Steps, features or options on the same level get the same size, weight and column. Make one larger only if the content says it matters more.
+- **Lower-ranked content must not sit beside higher-ranked content at a similar size.** Place it after, and smaller.
 - **Get the order right in black and white first.** If the hierarchy already reads without color, color is a bonus. If it only reads with color, fix the layout.
 
 ### 2. Align to columns, and span whole ones
@@ -63,7 +65,7 @@ Column widths follow from the formula and need not be multiples of the unit.
 
 ### 5. Let space show what belongs together
 
-The gap inside a group must be clearly smaller than the gap around it. Default to at least double. For example, set a heading 12 px above its paragraph and 48 px below the previous section. Try space before adding a line, box or background.
+The gap inside a group must be clearly smaller than the gap around it. Default to at least double. For example, set a heading 12 px above its paragraph and 48 px below the previous section. This is the law of proximity: a label set in its own far column, with its text across a wide gap, reads as unrelated, so put the label directly above or beside its text. Try space before adding a line, box or background.
 
 ### 6. Use empty space on purpose
 
