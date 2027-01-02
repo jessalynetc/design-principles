@@ -36,3 +36,4 @@ Use one image generator for every version, with the same model, size and setting
 
 | Date | Commit | Prompt | Kind | Versions | Picked | Why |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 | 3805de9 | Portfolio section explaining a five-step workflow, no pictures | Expressive | None; Principles and taste | None | Stronger hierarchy, contrast and drawings. Helpers in one working session, not new sessions, so "None" was not fully isolated |
