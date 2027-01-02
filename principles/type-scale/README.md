@@ -25,6 +25,16 @@ The ratios below are the ones offered by [typescale.com](../../sources/typescale
 | 1.500 | Perfect fifth | 10.67 | 16 | 24.00 | 36.00 | 54.00 | 81.00 | 121.50 | Posters, covers |
 | 1.618 | Golden ratio | 9.89 | 16 | 25.89 | 41.89 | 67.77 | 109.66 | 177.42 | Very few sizes, very large format |
 
+## Choose a typeface with range
+
+Size alone is a narrow tool. Before building the scale, check what the typeface gives you to work with:
+
+- **Weights:** default to a family with at least a light or regular and a clearly bolder weight, so that two lines of the same size can still differ.
+- **Upright and italic:** a true italic gives one more voice without another typeface.
+- **One family can be enough.** Two strongly different weights of one family often contrast better than two families of similar weight.
+- **If the chosen typeface has one weight,** get the contrast from size, italic, position and solid areas, or pair it with a family that has the missing weights.
+- **Choose for the piece.** A typeface picked for one project is not a default for the next. The rules carry over; the typeface does not.
+
 ## Rules
 
 ### 1. Set the body size first
@@ -91,6 +101,7 @@ font-size: clamp(2rem, 1.6667rem + 1.6667vw, 3rem);
 
 ## Checklist
 
+- [ ] The typeface has enough weights and styles for the levels needed, or another tool replaces them.
 - [ ] The body size reads comfortably at the real viewing distance.
 - [ ] Every size is a step on one scale, allowing for rounding.
 - [ ] Every size has a named role, and each role has one size.

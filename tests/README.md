@@ -36,3 +36,5 @@ Use one image generator for every version, with the same model, size and setting
 
 | Date | Commit | Prompt | Kind | Versions | Picked | Why |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 | 3805de9 | Portfolio section explaining a five-step workflow, no pictures | Expressive | None; Principles and taste | None | Stronger hierarchy, contrast and drawings. Helpers in one working session, not new sessions, so "None" was not fully isolated |
+| 2027-01-02 | 42a0fd9 | Portfolio section telling a short case study, with one drawing | Expressive | None; Principles and taste | Principles and taste | Better hierarchy, type and drawing. Faults found: labels too far from their text, one of three equal steps set much larger, results competing with the steps. Same weak isolation as round 1 |
