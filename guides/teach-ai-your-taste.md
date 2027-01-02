@@ -35,7 +35,15 @@ Do them in order. Do not start a step until the one before it passes its "Done w
 - **Do:** make the global instructions load the style file and the rubric. If a global file exists, show it before changing it.
 - **Write:** `~/.claude/CLAUDE.md`, or the equivalent for the tool.
 - **Ours, for someone who works only in the cloud:** nothing is written to a computer. Keep the style file in a private repo, load it from that repo's `CLAUDE.md`, and attach the repo to every project. Install the skills as a plugin, as the [README](../README.md) describes.
-- **Done when:** a new chat, asked "Without opening any files, what do you know about my design taste?", answers correctly.
+#### Private taste loading contract
+
+Project instructions must name an authorized private entry point and its owner or brand and medium. That entry point must identify the current confirmed direction, review rubric, decision sources and any task-specific brief. Existing files need not be renamed to `STYLE.md`. Public blank templates are not loaded personal taste.
+
+Every new maker session and every independent critic session must actually read the files it needs. Reading in the parent session does not prove transfer. Before work, record a receipt in a private work record: `owner/medium; source paths; versions or dates actually read; loaded / partial / unavailable; unconfirmed items and missing inputs`. If a source is not versioned, say so rather than guessing.
+
+If access or the rubric is missing, report it. General-principles work that does not depend on taste may continue; clarify first if missing inputs would change the direction. Never treat old chat memory, research inferences or public blank templates as loaded Confirmed taste.
+
+**Done when:** a fresh session reports its actual read list, applicable scope and unconfirmed items, and can locate the current effective rules. Separately verify that the critic receives the same versions of applicable files. Reciting taste alone is not proof of loading. Public records contain only whether loading passed, never private paths, quotations or preferences. Distinguish manual entry loading from runtime auto-loading; test results must say which was checked.
 
 ### 4. Make the project starter
 
