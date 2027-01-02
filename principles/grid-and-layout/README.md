@@ -35,6 +35,9 @@ If two rows seem to fit, ask whether one item should always win. If so, use a hi
 
 The grid carries a hierarchy; it cannot invent one. Give the first-ranked item a clear lead through scale, contrast, isolation or position ([Satori Graphics](../../sources/satori-layout-composition-2026.md)). Two items with equal emphasis compete, and neither is seen first.
 
+- Build the lead from size, weight, solid areas and position. Items of different importance must not get equal columns and equal marks.
+- **Get the order right in black and white first.** If the hierarchy already reads without color, color is a bonus. If it only reads with color, fix the layout.
+
 ### 2. Align to columns, and span whole ones
 
 Every element must begin on a column's left edge and end on a column's right edge. Text can end short of its column, but its box should not.
